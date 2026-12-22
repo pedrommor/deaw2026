@@ -1,2 +1,3 @@
 # deaw2026
-repo para practica 5 deaw git y github
+
+Repositorio para los ejercicios de Git del Módulo Despliegue de Aplicaciones Web (2º DAW)
